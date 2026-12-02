@@ -23,7 +23,7 @@ class Chinmay {
 
     String college = "Terna Engineering College";
 
-    double cgpa = 8.6;
+    double cgpa = 8.48;
 
     String currentFocus = "Java + Data Structures & Algorithms";
 
@@ -95,17 +95,16 @@ class Chinmay {
 
 ## 📂 Featured Projects
 
+📌 ChatSphere
+
 📌 Quiz Management System
 
 📌 Student Management System
 
-📌 FRA Atlas & Decision Support System (Smart India Hackathon)
 
 ---
 
 ## 🏆 Hackathons
-
-🥇 Smart India Hackathon (SIH)
 
 🥈 TechTashan – Smart Soch, Smart Solutions
 
